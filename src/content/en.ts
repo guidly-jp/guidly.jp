@@ -83,24 +83,41 @@ export const en: SiteContent = {
   },
   about: {
     label: "About",
+    representative: {
+      name: "Keisuke Kon",
+      nameSub: "今 啓亮",
+      role: "Representative Director & CEO",
+      timeline: [
+        { date: "", title: "Started his first business while at Hokkaido University, then founded a recruitment agency in Cambodia", body: "" },
+        { date: "2015", title: "Founded Marugoto Inc.", body: "" },
+        { date: "2026", title: "Became Representative Director of Guidly, Inc.", body: "" },
+        { date: "Book", title: "A book on mid-career hiring", body: "" },
+        { date: "Awards", title: "25th Japan Venture Awards, Special Award for Regional Contribution / Hokkaido Entrepreneur Awards, Excellence Award", body: "" },
+      ],
+    },
     name: "Takumi Miyata",
     nameSub: "宮田 巧",
-    role: "Founder & CEO · B.Com., Keio University",
+    role: "Founder",
     timeline: [
       {
-        date: "2017.03",
-        title: "Joined HERP, an HR-tech startup, as a new graduate",
-        body: "Ran the business side end to end, from marketing and sales to customer success, through the company's rapid growth from its first year.",
+        date: "2017",
+        title: "Graduated from Keio University and joined HERP as a new graduate",
+        body: "",
       },
       {
-        date: "2024.02",
+        date: "2024",
         title: "Started working independently",
-        body: "Digital transformation support and new-service development for small and mid-sized companies, grounded in how they actually operate.",
+        body: "",
       },
       {
-        date: "2025.05",
+        date: "2025",
         title: "Founded Guidly, Inc.",
-        body: "Incorporated to build the bridge between Japan's tax-accountant industry and small businesses, bringing the tools and pace of the startup world to it.",
+        body: "",
+      },
+      {
+        date: "2026",
+        title: "Handed over the CEO role to Keisuke Kon",
+        body: "",
       },
     ],
   },
@@ -114,7 +131,9 @@ export const en: SiteContent = {
         dd: ["TREEBASE, Ki NINARU Bldg., Minami 1-jo Nishi 2-chome 1-2,", "Chuo-ku, Sapporo, Hokkaido 060-0061, Japan"],
       },
       { dt: "Founded", dd: ["May 2025"] },
-      { dt: "Representative", dd: ["Takumi Miyata, CEO"] },
+      { dt: "Representative", dd: ["Keisuke Kon, CEO"] },
+      { dt: "Operations", dd: ["Zerohachi Inc."] },
+      { dt: "Partner", dd: ["Takumi Miyata (Founder)"] },
       {
         dt: "Business",
         dd: [
