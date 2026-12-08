@@ -37,7 +37,7 @@ export function organizationJsonLd(t: SiteContent) {
     founder: { "@type": "Person", name: t.lang === "ja" ? "宮田 巧" : "Takumi Miyata" },
     address: {
       "@type": "PostalAddress",
-      streetAddress: t.lang === "ja" ? "南1条西2丁目1-2 木NINARU BLDG. TREEBASE" : "Minami 1-jo Nishi 2-chome 1-2, Ki NINARU Bldg. TREEBASE",
+      streetAddress: t.lang === "ja" ? "南一条西十六丁目1番地323 春野ビル3F" : "Haruno Bldg. 3F, 1-323 Minami 1-jo Nishi 16-chome",
       addressLocality: t.lang === "ja" ? "札幌市中央区" : "Chuo-ku, Sapporo",
       addressRegion: t.lang === "ja" ? "北海道" : "Hokkaido",
       postalCode: "060-0061",

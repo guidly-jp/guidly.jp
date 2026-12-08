@@ -64,7 +64,7 @@ export default function PrivacyPage() {
             <p className="text-[15px] text-ink-2">
               ガイドリー株式会社
               <br />
-              〒060-0061 札幌市中央区南1条西2丁目1-2 木NINARU BLDG. TREEBASE
+              〒060-0061 北海道札幌市中央区南一条西十六丁目1番地323 春野ビル3F
             </p>
           </section>
         </div>
