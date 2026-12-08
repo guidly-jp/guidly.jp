@@ -87,8 +87,6 @@ export const ja: SiteContent = {
       nameSub: "Keisuke Kon",
       role: "代表取締役",
       timeline: [
-        { date: "学生時代", title: "北海道大学在学中に学生起業", body: "" },
-        { date: "2013年", title: "カンボジアで人材紹介会社を起業", body: "" },
         { date: "2015年", title: "マルゴト株式会社 創業", body: "" },
         { date: "2025年", title: "ゼロハチ株式会社 創業", body: "" },
         { date: "2026年", title: "ガイドリー株式会社 代表取締役に就任", body: "" },

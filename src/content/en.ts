@@ -88,8 +88,6 @@ export const en: SiteContent = {
       nameSub: "今 啓亮",
       role: "Representative Director & CEO",
       timeline: [
-        { date: "Student", title: "Started his first business while at Hokkaido University", body: "" },
-        { date: "2013", title: "Founded a recruitment agency in Cambodia", body: "" },
         { date: "2015", title: "Founded Marugoto Inc.", body: "" },
         { date: "2025", title: "Founded Zerohachi Inc.", body: "" },
         { date: "2026", title: "Became Representative Director of Guidly, Inc.", body: "" },
