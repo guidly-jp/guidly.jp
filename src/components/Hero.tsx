@@ -8,7 +8,7 @@ export default function Hero({ t }: { t: SiteContent }) {
       <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
         <div className="grid grid-cols-1 items-end gap-10 md:grid-cols-12">
           <Reveal className="flex flex-col gap-8 md:col-span-8">
-            <div className="flex items-center gap-3.5 font-en text-xs font-medium uppercase tracking-[0.18em] text-ink-3">
+            <div className="flex items-center gap-3.5 font-en text-xs font-medium uppercase tracking-[0.18em] text-ink">
               <span className="inline-block h-px w-7 bg-accent" aria-hidden="true" />
               <span>{t.hero.label}</span>
             </div>
@@ -19,7 +19,7 @@ export default function Hero({ t }: { t: SiteContent }) {
                 </span>
               ))}
             </h1>
-            <p className="max-w-[640px] text-[16px] leading-[1.9] text-ink-2 md:text-[17px]">{t.hero.lead}</p>
+            <p className="max-w-[640px] text-[16px] leading-[1.9] text-ink md:text-[17px]">{t.hero.lead}</p>
             <div className="flex flex-col gap-3.5 pt-2 md:flex-row md:items-center">
               <a
                 href="#services"
@@ -41,10 +41,10 @@ export default function Hero({ t }: { t: SiteContent }) {
             {t.hero.index.map((item) => (
               <div key={item.num} className="flex items-center justify-between border-b border-line py-4">
                 <div className="flex items-baseline gap-3.5">
-                  <span className="font-en text-xs text-ink-3">{item.num}</span>
+                  <span className="font-en text-xs text-ink">{item.num}</span>
                   <span className="text-[15px] font-medium">{item.name}</span>
                 </div>
-                <span className="font-en text-xs text-ink-3">{item.tag}</span>
+                <span className="font-en text-xs text-ink">{item.tag}</span>
               </div>
             ))}
           </Reveal>

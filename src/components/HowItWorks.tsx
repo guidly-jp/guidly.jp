@@ -95,19 +95,19 @@ function MobileDiagram({ t }: { t: SiteContent }) {
     <div className="flex flex-col gap-3">
       <div className="flex flex-col gap-1 rounded-md border border-diagram-line p-4">
         <span className="font-bold">{h.owners.title}</span>
-        <span className="text-[13px] text-dark-muted">{h.owners.sub}</span>
+        <span className="text-[13px] text-white">{h.owners.sub}</span>
       </div>
       <Step>{h.consult}</Step>
       <div className="flex flex-col gap-1 rounded-md bg-white p-4 text-ink">
         <span className="font-bold">
           {h.media.line1} / {h.media.line2}
         </span>
-        <span className="text-[13px] text-ink-3">{h.media.sub}</span>
+        <span className="text-[13px] text-ink">{h.media.sub}</span>
       </div>
       <Step>{`${h.refer} / ${h.interview}`}</Step>
       <div className="flex flex-col gap-1 rounded-md border border-diagram-line p-4">
         <span className="font-bold">{h.firms.title}</span>
-        <span className="text-[13px] text-dark-muted">{h.firms.sub}</span>
+        <span className="text-[13px] text-white">{h.firms.sub}</span>
       </div>
       <Step up>{h.supportShort}</Step>
       <div className="rounded-md bg-accent px-4 py-3.5 text-sm font-bold">{h.supportMenu}</div>

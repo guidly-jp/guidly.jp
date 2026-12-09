@@ -6,7 +6,7 @@ import type { ServiceItem, SiteContent } from "@/content/types";
 
 function Tag({ children }: { children: string }) {
   return (
-    <span className="inline-flex h-[26px] items-center rounded-full border border-line bg-white px-2.5 text-xs text-ink-2">{children}</span>
+    <span className="inline-flex h-[26px] items-center rounded-full border border-line bg-white px-2.5 text-xs text-ink">{children}</span>
   );
 }
 
@@ -49,7 +49,7 @@ export default function Services({ t }: { t: SiteContent }) {
                   i === t.services.items.length - 1 ? "border-b" : ""
                 }`}
               >
-                <div className="font-en text-[13px] text-ink-3 md:col-span-1 md:pt-1.5">{item.num}</div>
+                <div className="font-en text-[13px] text-ink md:col-span-1 md:pt-1.5">{item.num}</div>
                 <div className="flex flex-col gap-4 md:col-span-4">
                   <ServiceName item={item} />
                   <div className="flex flex-wrap gap-2">
@@ -60,7 +60,7 @@ export default function Services({ t }: { t: SiteContent }) {
                 </div>
                 <div className="flex flex-col gap-3 md:col-span-5">
                   <h3 className="text-xl font-bold leading-[1.5]">{item.title}</h3>
-                  <p className="text-[15px] text-ink-2">{item.body}</p>
+                  <p className="text-[15px] text-ink">{item.body}</p>
                   {item.menu && (
                     <div className="flex flex-wrap gap-2 pt-0.5">
                       {item.menu.map((m) => (

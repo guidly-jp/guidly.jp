@@ -33,25 +33,25 @@ export default function PrivacyPage() {
           <Link href="/" className="font-en text-[17px] font-semibold tracking-wide text-ink">
             Guidly, Inc.
           </Link>
-          <Link href="/" className="inline-flex items-center gap-2 text-sm text-ink-2 transition-colors hover:text-accent">
+          <Link href="/" className="inline-flex items-center gap-2 text-sm text-ink transition-colors hover:text-accent">
             <ArrowLeft size={16} strokeWidth={2} />
             トップへ戻る
           </Link>
         </div>
       </header>
       <main className="mx-auto w-full max-w-[760px] px-5 py-16 md:px-10 md:py-24">
-        <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-ink-3">Privacy Policy</span>
+        <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-ink">Privacy Policy</span>
         <h1 className="mt-4 text-3xl font-bold leading-[1.35] md:text-[34px]">プライバシーポリシー</h1>
-        <p className="mt-8 text-[15px] text-ink-2">
+        <p className="mt-8 text-[15px] text-ink">
           ガイドリー株式会社（以下「当社」といいます）は、お客様のプライバシーを尊重し、個人情報の保護に努めます。当社は、以下の方針に基づき個人情報を適切に取り扱います。
         </p>
         <div className="mt-10 flex flex-col gap-8">
           {sections.map((s) => (
             <section key={s.h} className="flex flex-col gap-3">
               <h2 className="text-lg font-bold">{s.h}</h2>
-              {s.p && <p className="text-[15px] text-ink-2">{s.p}</p>}
+              {s.p && <p className="text-[15px] text-ink">{s.p}</p>}
               {s.list && (
-                <ul className="list-disc space-y-1 pl-6 text-[15px] text-ink-2">
+                <ul className="list-disc space-y-1 pl-6 text-[15px] text-ink">
                   {s.list.map((li) => (
                     <li key={li}>{li}</li>
                   ))}
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
           ))}
           <section className="flex flex-col gap-3">
             <h2 className="text-lg font-bold">8. お問い合わせ窓口</h2>
-            <p className="text-[15px] text-ink-2">
+            <p className="text-[15px] text-ink">
               ガイドリー株式会社
               <br />
               〒060-0061 北海道札幌市中央区南一条西十六丁目1番地323 春野ビル3F
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
           </section>
         </div>
       </main>
-      <footer className="border-t border-line py-8 text-center font-en text-xs text-ink-3">© {new Date().getFullYear()} Guidly, Inc.</footer>
+      <footer className="border-t border-line py-8 text-center font-en text-xs text-ink">© {new Date().getFullYear()} Guidly, Inc.</footer>
     </>
   );
 }

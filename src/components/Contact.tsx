@@ -24,7 +24,7 @@ export default function Contact({ t }: { t: SiteContent }) {
               >
                 <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-accent">{r.label}</span>
                 <span className="text-lg font-bold leading-[1.5]">{r.title}</span>
-                <span className="flex-grow text-sm text-ink-2">{r.body}</span>
+                <span className="flex-grow text-sm text-ink">{r.body}</span>
                 <span className={`inline-flex items-center gap-2 self-start border-b border-ink pb-0.5 text-sm font-medium ${r.en ? "font-en" : ""}`}>
                   {r.cta}
                   <ArrowUpRight size={14} strokeWidth={2} />
@@ -38,7 +38,7 @@ export default function Contact({ t }: { t: SiteContent }) {
           <div className="grid grid-cols-1 items-start gap-8 border-t border-line pt-6 md:grid-cols-2 md:gap-16">
             <div className="flex flex-col gap-3 md:pt-6">
               <span className="text-xl font-bold">{c.form.title}</span>
-              <p className="text-sm text-ink-2">{c.form.body}</p>
+              <p className="text-sm text-ink">{c.form.body}</p>
             </div>
             <div className="md:pt-6">
               <ContactForm t={c.form} lang={t.lang} />

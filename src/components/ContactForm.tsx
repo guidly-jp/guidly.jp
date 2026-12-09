@@ -46,14 +46,14 @@ export default function ContactForm({ t, lang }: Props) {
     return (
       <div className="flex flex-col gap-2 rounded border border-line bg-white p-6">
         <span className="text-lg font-bold">{t.successTitle}</span>
-        <p className="text-sm text-ink-2">{t.successBody}</p>
+        <p className="text-sm text-ink">{t.successBody}</p>
       </div>
     );
   }
 
   const input =
     "h-12 w-full rounded border border-line bg-white px-3.5 text-[15px] text-ink placeholder:text-ink-3 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20";
-  const label = "text-[13px] font-medium text-ink-2";
+  const label = "text-[13px] font-medium text-ink";
   const err = "text-xs text-red-600";
 
   return (
@@ -90,7 +90,7 @@ export default function ContactForm({ t, lang }: Props) {
       </div>
       <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" {...register("_gotcha")} />
 
-      <p className="text-xs text-ink-3">
+      <p className="text-xs text-ink">
         {t.privacyBefore}
         <Link href={t.privacyHref} className="border-b border-ink-3 transition-colors hover:text-accent">
           {t.privacyLabel}

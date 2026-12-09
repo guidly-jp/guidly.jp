@@ -11,26 +11,26 @@ export default function Footer({ t }: { t: SiteContent }) {
         <div className="grid grid-cols-1 items-start gap-10 md:grid-cols-2">
           <div className="flex flex-col gap-2.5">
             <span className="font-en text-lg font-semibold">Guidly, Inc.</span>
-            <span className="text-[13px] text-dark-muted">{f.tagline}</span>
+            <span className="text-[13px] text-white">{f.tagline}</span>
           </div>
           <div className="flex gap-10 text-[13px] md:justify-end">
             <div className="flex flex-col gap-2.5">
-              <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-dark-muted">{f.servicesLabel}</span>
+              <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-white">{f.servicesLabel}</span>
               {f.services.map((s) => (
-                <a key={s.href} href={s.href} target="_blank" rel="noopener" className="text-white transition-colors hover:text-dark-soft">
+                <a key={s.href} href={s.href} target="_blank" rel="noopener" className="text-white transition-colors hover:text-white">
                   {s.label}
                 </a>
               ))}
             </div>
             <div className="flex flex-col gap-2.5">
-              <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-dark-muted">{f.companyLabel}</span>
+              <span className="font-en text-xs font-medium uppercase tracking-[0.18em] text-white">{f.companyLabel}</span>
               {f.companyLinks.map((l) =>
                 isExternal(l.href) || l.href.startsWith("#") ? (
-                  <a key={l.href} href={l.href} className="text-white transition-colors hover:text-dark-soft">
+                  <a key={l.href} href={l.href} className="text-white transition-colors hover:text-white">
                     {l.label}
                   </a>
                 ) : (
-                  <Link key={l.href} href={l.href} className="text-white transition-colors hover:text-dark-soft">
+                  <Link key={l.href} href={l.href} className="text-white transition-colors hover:text-white">
                     {l.label}
                   </Link>
                 ),
@@ -38,7 +38,7 @@ export default function Footer({ t }: { t: SiteContent }) {
             </div>
           </div>
         </div>
-        <div className="flex items-center justify-between border-t border-dark-line pt-6 text-xs text-dark-muted">
+        <div className="flex items-center justify-between border-t border-dark-line pt-6 text-xs text-white">
           <span className="font-en">
             © {year} {f.copyright}
           </span>

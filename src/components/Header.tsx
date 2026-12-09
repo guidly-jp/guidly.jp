@@ -22,7 +22,7 @@ export default function Header({ t }: { t: SiteContent }) {
 
         <nav className="hidden items-center gap-9 font-en text-sm font-medium md:flex">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="text-ink-2 transition-colors hover:text-accent">
+            <a key={l.href} href={l.href} className="text-ink transition-colors hover:text-accent">
               {l.label}
             </a>
           ))}
@@ -32,7 +32,7 @@ export default function Header({ t }: { t: SiteContent }) {
           <div className="flex items-center gap-2.5 font-en text-[13px] font-medium">
             <span className="text-ink">{t.switchTo.current}</span>
             <span className="h-3 w-px bg-[#cfd0cb]" aria-hidden="true" />
-            <Link href={t.switchTo.href} className="text-ink-3 transition-colors hover:text-accent" hrefLang={t.lang === "ja" ? "en" : "ja"}>
+            <Link href={t.switchTo.href} className="text-ink transition-colors hover:text-accent" hrefLang={t.lang === "ja" ? "en" : "ja"}>
               {t.switchTo.label}
             </Link>
           </div>
