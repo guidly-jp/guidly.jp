@@ -132,8 +132,6 @@ export const en: SiteContent = {
       },
       { dt: "Founded", dd: ["May 2025"] },
       { dt: "Representative", dd: ["Keisuke Kon, CEO"] },
-      { dt: "Operations", dd: ["Zerohachi Inc."] },
-      { dt: "Partner", dd: ["Takumi Miyata (Founder)"] },
       {
         dt: "Business",
         dd: [
