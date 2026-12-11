@@ -8,7 +8,7 @@ type Person = {
   name: string;
   nameSub: string;
   role: string;
-  timeline: { date: string; title: string; body: string }[];
+  timeline: { date: string; title: string; body: string; href?: string }[];
 };
 
 function PersonBlock({ p }: { p: Person }) {
@@ -39,7 +39,13 @@ function PersonBlock({ p }: { p: Person }) {
               <span aria-hidden className="mt-[0.7em] size-[5px] shrink-0 rounded-full bg-ink" />
               <p className="text-[15px] font-medium leading-[1.7] text-ink [word-break:auto-phrase]">
                 {item.date && <span className="mr-2.5">{item.date}</span>}
-                {item.title}
+                {item.href ? (
+                  <a href={item.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-70">
+                    {item.title}
+                  </a>
+                ) : (
+                  item.title
+                )}
               </p>
             </li>
           ))}

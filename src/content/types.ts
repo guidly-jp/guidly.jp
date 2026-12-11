@@ -54,11 +54,11 @@ export interface SiteContent {
   };
   about: {
     label: string;
-    representative: { name: string; nameSub: string; role: string; timeline: { date: string; title: string; body: string }[] };
+    representative: { name: string; nameSub: string; role: string; timeline: { date: string; title: string; body: string; href?: string }[] };
     name: string;
     nameSub: string;
     role: string;
-    timeline: { date: string; title: string; body: string }[];
+    timeline: { date: string; title: string; body: string; href?: string }[];
   };
   company: {
     label: string;

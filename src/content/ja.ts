@@ -90,7 +90,7 @@ export const ja: SiteContent = {
         { date: "2015年", title: "マルゴト株式会社 創業", body: "" },
         { date: "2025年", title: "ゼロハチ株式会社 創業", body: "" },
         { date: "2026年", title: "ガイドリー株式会社 代表取締役に就任", body: "" },
-        { date: "著書", title: "「本当にほしい人材」が集まる 中途採用の定石", body: "" },
+        { date: "著書", title: "「本当にほしい人材」が集まる 中途採用の定石", body: "", href: "https://www.amazon.co.jp/dp/4534060424/" },
         { date: "受賞", title: "Japan Venture Awards 地域貢献特別賞　北の起業家表彰 優秀賞", body: "" },
       ],
     },
