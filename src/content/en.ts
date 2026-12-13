@@ -91,7 +91,7 @@ export const en: SiteContent = {
         { date: "2015", title: "Founded Marugoto Inc.", body: "" },
         { date: "2025", title: "Founded Zerohachi Inc.", body: "" },
         { date: "2026", title: "Became Representative Director of Guidly, Inc.", body: "" },
-        { date: "Book", title: "A book on mid-career hiring", body: "" },
+        { date: "Book", title: "「本当にほしい人材」が集まる 中途採用の定石", body: "", href: "https://www.amazon.co.jp/dp/4534060424/" },
         { date: "Awards", title: "Japan Venture Awards, Special Award for Regional Contribution / Hokkaido Entrepreneur Awards, Excellence Award", body: "" },
       ],
     },
